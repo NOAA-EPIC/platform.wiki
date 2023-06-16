@@ -8,9 +8,9 @@ AUS: https://github.com/orgs/NOAA-EPIC/projects/6
 
 # EPIC Program Increment 9 Proposed Features:
 
-Feature 1:
+Feature 1: 
 
-Feature 2:
+Feature 2: 
 
 # EPIC Program Increment 9:
 
