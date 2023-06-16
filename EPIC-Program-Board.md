@@ -9,7 +9,9 @@ AUS: https://github.com/orgs/NOAA-EPIC/projects/6
 # EPIC Program Increment 9:
 
 PI 9.1:
+
 Platform: https://github.com/orgs/NOAA-EPIC/projects/3
+
 AUS: https://github.com/orgs/NOAA-EPIC/projects/6
 
 PI 9.2:
